@@ -28,4 +28,4 @@ The policy describes the November 18, 2026 app, including Anywhere, Home/Work ch
 
 ## App Store link
 
-Set `appStoreUrl` in `config.js` once the real `https://apps.apple.com/…` listing URL exists. Until then the page displays “Coming to the App Store.” Do not put a developer key or private app configuration in this repository.
+Keep `appStoreUrl` in `config.js` and the download link in `index.html` pointed at [Trainquility on the App Store](https://apps.apple.com/us/app/trainquility/id6836608058). The HTML link works even when JavaScript is disabled. Keep developer keys and private app configuration out of this repository.
